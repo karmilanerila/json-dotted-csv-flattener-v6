@@ -1,6 +1,11 @@
 # Fastest Nested JSON Flattener to Dotted CSV
 
-Entry for the make.fun bounty "Fastest Nested JSON Flattener to Dotted CSV".
+![make.fun bounty](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)
+![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-dotted-csv-flattener-v6/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-dotted-csv-flattener-v6/reward.svg)
+
+Entry for the make.fun bounty
+["Fastest Nested JSON Flattener to Dotted CSV"](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce).
 
 `main.ts` (plain JavaScript, run as `node main.ts` on Node 22) reads the one
 JSON file in `/input` — an array of objects — and writes the flattened CSV
